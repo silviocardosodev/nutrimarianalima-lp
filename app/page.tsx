@@ -1,19 +1,15 @@
-const processSteps = [
-  {
-    step: "01",
-    title: "Consulta Inicial",
-    text: "Avaliação completa de rotina, histórico, sinais clínicos, exames e objetivo principal.",
-  },
-  {
-    step: "02",
-    title: "Plano Personalizado",
-    text: "Estratégia alimentar com cardápio flexível, substituições e orientações para sua realidade.",
-  },
-  {
-    step: "03",
-    title: "Acompanhamento",
-    text: "Retornos periódicos para ajustes, evolução de metas e suporte contínuo de adesão.",
-  },
+import DraggableConsultationSlider from "./components/DraggableConsultationSlider";
+
+const specialties = [
+  "Emagrecimento saudável",
+  "Reeducação alimentar",
+  "Nutrição clínica",
+  "Saúde intestinal",
+  "Planejamento personalizado",
+  "Nutrição esportiva",
+  "Modulação genética",
+  "Nutrição infantil",
+  "Acompanhamento bariátrico",
 ];
 
 const results = [
@@ -23,6 +19,34 @@ const results = [
   "Controle de fome emocional e compulsão",
   "Organização alimentar para rotina corrida",
   "Resultados sustentáveis no longo prazo",
+];
+
+const consultationSlides = [
+  {
+    title: "Avaliação completa do seu histórico, rotina e objetivos",
+    image:
+      "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    title: "Análise e/ou solicitação de exames",
+    image:
+      "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    title: "Criação de um plano alimentar personalizado",
+    image:
+      "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    title: "Orientações práticas e fáceis de aplicar",
+    image:
+      "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    title: "Acompanhamento e ajustes conforme evolução",
+    image:
+      "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1200&q=80",
+  },
 ];
 
 const testimonials = [
@@ -144,24 +168,50 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section-alt" id="metodo">
-        <div className="container">
-          <div className="section-head">
-            <p>Método</p>
-            <h2>Um processo claro para gerar resultado sustentável</h2>
-          </div>
-          <div className="steps">
-            {processSteps.map((item) => (
-              <article key={item.step} className="step-card">
-                <span>{item.step}</span>
-                <div>
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                </div>
+      <section className="specialties-section" id="metodo">
+        <div className="container specialties-shell">
+          <p className="specialties-kicker">Especialidades</p>
+          <h2>Minhas especialidades</h2>
+          <p className="specialties-lead">
+            Atendimento focado em diferentes necessidades, sempre com uma
+            abordagem individualizada. Cada plano é construído de acordo com sua
+            rotina, objetivos e histórico de saúde.
+          </p>
+
+          <div className="specialties-grid">
+            {specialties.map((item) => (
+              <article key={item} className="specialty-pill">
+                {item}
               </article>
             ))}
           </div>
         </div>
+      </section>
+
+      <section className="consultation-section">
+        <div className="container consultation-head">
+          <div>
+            <p className="consultation-kicker">Consultas</p>
+            <h2>Como funciona a consulta nutricional?</h2>
+          </div>
+
+          <article className="consultation-profile">
+            <div className="consultation-profile-top">
+              <span className="consultation-profile-avatar" aria-hidden="true" />
+              <div>
+                <strong>Mariana Lima</strong>
+                <small>Nutricionista</small>
+              </div>
+            </div>
+
+            <p>
+              <strong>Consultas online ou presenciais,</strong> com a mesma
+              qualidade e atenção.
+            </p>
+          </article>
+        </div>
+
+        <DraggableConsultationSlider slides={consultationSlides} />
       </section>
 
       <section className="container section" id="resultados">

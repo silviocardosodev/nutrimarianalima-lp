@@ -333,6 +333,244 @@ p {
   max-width: 31ch;
 }
 
+.specialties-section {
+  padding-block: clamp(1.6rem, 4vw, 3rem) clamp(2.1rem, 6vw, 5rem);
+  background: #f5f5f5;
+}
+
+.specialties-shell {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #7d8978;
+  padding: clamp(2.2rem, 4.6vw, 4.2rem) clamp(1.05rem, 4vw, 4.4rem)
+    clamp(2rem, 4vw, 3.4rem);
+}
+
+.specialties-shell::after {
+  content: "";
+  position: absolute;
+  top: -120px;
+  right: -170px;
+  width: min(520px, 40vw);
+  height: min(760px, 66vw);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 30% 28%, rgba(203, 214, 198, 0.16), transparent 52%),
+    radial-gradient(circle at 60% 65%, rgba(179, 190, 172, 0.12), transparent 58%);
+  pointer-events: none;
+}
+
+.specialties-kicker,
+.specialties-shell h2,
+.specialties-lead {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.specialties-kicker {
+  font-size: clamp(1rem, 1.1vw, 1.3rem);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #bcc5b9;
+}
+
+.specialties-shell h2 {
+  margin-top: 0.55rem;
+  font-size: clamp(2.4rem, 4.5vw, 5.1rem);
+  line-height: 1.06;
+  font-weight: 400;
+  color: #e7ece3;
+}
+
+.specialties-shell h2::after {
+  content: "";
+  display: block;
+  width: min(610px, 72%);
+  margin: 0.5rem auto 0;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(215, 223, 211, 0.22);
+}
+
+.specialties-lead {
+  margin: 1.05rem auto 0;
+  max-width: 42ch;
+  font-size: clamp(1.05rem, 1.75vw, 2rem);
+  line-height: 1.16;
+  color: #d6ddd2;
+}
+
+.specialties-grid {
+  position: relative;
+  z-index: 1;
+  margin-top: clamp(1.3rem, 3vw, 2.5rem);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.8rem, 1.2vw, 1.25rem);
+}
+
+.specialty-pill {
+  background: #d9dfd5;
+  border-radius: 18px;
+  min-height: clamp(62px, 5vw, 84px);
+  display: grid;
+  place-items: center;
+  padding: 0.7rem 1rem;
+  text-align: center;
+  font-size: clamp(1.12rem, 1.6vw, 2rem);
+  line-height: 1.12;
+  color: #4b5b48;
+}
+
+.consultation-section {
+  padding: clamp(1.8rem, 4vw, 3.2rem) 0 clamp(2rem, 4vw, 3.4rem);
+  background: #f5f5f5;
+}
+
+.consultation-head {
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  align-items: start;
+  gap: clamp(1rem, 2.2vw, 2rem);
+}
+
+.consultation-kicker {
+  font-size: clamp(0.95rem, 1vw, 1.08rem);
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+  color: #a3aaa2;
+}
+
+.consultation-head h2 {
+  margin-top: 0.5rem;
+  max-width: 14ch;
+  font-size: clamp(2.1rem, 4vw, 4.6rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  color: #2f432e;
+  font-weight: 400;
+}
+
+.consultation-profile {
+  padding-top: clamp(0.2rem, 1.8vw, 1.1rem);
+}
+
+.consultation-profile-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.consultation-profile-avatar {
+  width: clamp(46px, 3.8vw, 60px);
+  height: clamp(46px, 3.8vw, 60px);
+  border-radius: 50%;
+  background-image: url("/mariana-lima-nutri.png");
+  background-size: cover;
+  background-position: center;
+  border: 2px solid #7a9871;
+}
+
+.consultation-profile strong {
+  display: block;
+  font-size: clamp(1.2rem, 1.35vw, 1.68rem);
+  line-height: 1.08;
+  color: #2f3a2f;
+}
+
+.consultation-profile small {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: clamp(0.95rem, 1.1vw, 1.25rem);
+  color: #6a7569;
+}
+
+.consultation-profile p {
+  margin-top: 1rem;
+  max-width: 25ch;
+  font-size: clamp(1.22rem, 1.8vw, 2.2rem);
+  line-height: 1.15;
+  color: #737c74;
+}
+
+.consultation-profile p strong {
+  font-size: inherit;
+  color: #5f675f;
+}
+
+.consultation-slider-wrap {
+  margin-top: clamp(1.2rem, 2.6vw, 2rem);
+  overflow: hidden;
+}
+
+.consultation-track {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 16px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 2px 10px;
+  cursor: grab;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: #9aaa96 transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+}
+
+.consultation-card {
+  width: clamp(260px, 19vw, 372px);
+  border-radius: 18px;
+  overflow: hidden;
+  background: #e8ece7;
+  box-shadow: 0 10px 22px rgba(59, 67, 58, 0.12);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  scroll-snap-align: start;
+}
+
+.consultation-card img {
+  width: 100%;
+  height: clamp(250px, 18vw, 356px);
+  object-fit: cover;
+  display: block;
+}
+
+.consultation-card-caption {
+  min-height: clamp(90px, 7vw, 124px);
+  background: #2f5125;
+  display: grid;
+  place-items: center;
+  padding: 0.85rem 1rem;
+}
+
+.consultation-card-caption p {
+  color: #f3f8f2;
+  text-align: center;
+  font-size: clamp(1.03rem, 1.28vw, 1.56rem);
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.consultation-track::-webkit-scrollbar {
+  height: 8px;
+}
+
+.consultation-track::-webkit-scrollbar-thumb {
+  background: #9aaa96;
+  border-radius: 999px;
+}
+
+.consultation-track.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
 .section {
   padding-block: clamp(1.4rem, 3vw, 2.7rem);
 }
@@ -555,6 +793,26 @@ p {
     line-height: 1.3;
   }
 
+  .specialties-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .consultation-head {
+    grid-template-columns: 1fr;
+  }
+
+  .consultation-head h2 {
+    max-width: 100%;
+  }
+
+  .consultation-profile p {
+    max-width: 100%;
+  }
+
+  .consultation-card {
+    width: clamp(250px, 36vw, 330px);
+  }
+
   .hero-media {
     min-height: 500px;
   }
@@ -670,6 +928,79 @@ p {
     margin-top: 1rem;
     font-size: 1rem;
     line-height: 1.36;
+  }
+
+  .specialties-shell {
+    border-radius: 18px;
+    padding: 1.3rem 0.9rem 1.2rem;
+  }
+
+  .specialties-shell h2 {
+    font-size: clamp(2rem, 9vw, 2.8rem);
+  }
+
+  .specialties-shell h2::after {
+    width: 88%;
+    margin-top: 0.4rem;
+    height: 3px;
+  }
+
+  .specialties-lead {
+    margin-top: 0.8rem;
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+
+  .specialties-grid {
+    margin-top: 1rem;
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .specialty-pill {
+    min-height: 54px;
+    border-radius: 14px;
+    font-size: 1.05rem;
+  }
+
+  .consultation-section {
+    padding-top: 1.5rem;
+  }
+
+  .consultation-head h2 {
+    font-size: clamp(1.8rem, 8.4vw, 2.65rem);
+  }
+
+  .consultation-profile p {
+    margin-top: 0.7rem;
+    font-size: 1.1rem;
+    line-height: 1.32;
+  }
+
+  .consultation-slider-wrap {
+    margin-top: 0.95rem;
+  }
+
+  .consultation-track {
+    gap: 12px;
+  }
+
+  .consultation-card {
+    width: min(82vw, 296px);
+    border-radius: 14px;
+  }
+
+  .consultation-card img {
+    height: 220px;
+  }
+
+  .consultation-card-caption {
+    min-height: 82px;
+    padding: 0.7rem 0.85rem;
+  }
+
+  .consultation-card-caption p {
+    font-size: 1rem;
   }
 
   .btn {
