@@ -1,21 +1,3 @@
-const services = [
-  {
-    title: "Emagrecimento Saudável",
-    description:
-      "Plano alimentar individualizado para reduzir gordura com segurança, sem extremismos e com foco em manutenção de resultados.",
-  },
-  {
-    title: "Reeducação Alimentar",
-    description:
-      "Organização da rotina, estratégias comportamentais e ajustes práticos para você comer bem sem culpa e sem efeito sanfona.",
-  },
-  {
-    title: "Nutrição Clínica",
-    description:
-      "Acompanhamento para sintomas digestivos, inflamação, exames alterados e melhora global da sua saúde metabólica.",
-  },
-];
-
 const processSteps = [
   {
     step: "01",
@@ -84,61 +66,81 @@ export default function Home() {
   return (
     <main>
       <header className="hero" id="inicio">
-        <nav className="container nav">
-          <p className="logo">Mariana Lima Santos • CRN XXXXXXXX</p>
-          <div className="nav-links" aria-label="Navegação principal">
-            <a href="#servicos">Serviços</a>
-            <a href="#metodo">Método</a>
-            <a href="#depoimentos">Depoimentos</a>
-            <a href="#faq">FAQ</a>
-            <a href="#contato">Contato</a>
-          </div>
-        </nav>
+        <div className="hero-frame">
+          <div className="hero-top-strip" aria-hidden="true" />
+          <div className="hero-shell">
+            <div className="hero-copy">
+              <div className="hero-kicker-wrap">
+                <span className="hero-kicker">Desafio 21 Dias</span>
+                <strong>Participe agora</strong>
+              </div>
 
-        <div className="container hero-grid">
-          <div>
-            <p className="badge">Nutricionista clínica e comportamental</p>
-            <h1>
-              Transforme sua alimentação com um plano leve, estratégico e
-              totalmente personalizado.
-            </h1>
-            <p className="lead">
-              Atendimento para mulheres que desejam emagrecer com saúde,
-              recuperar energia e construir resultados reais sem viver em
-              dietas restritivas.
-            </p>
-            <p className="lead">Mariana Lima Santos • CRN XXXXXXXX • São Paulo</p>
-            <div className="hero-actions">
-              <a className="btn btn-primary" href="#contato">
-                Agendar avaliação
-              </a>
-              <a className="btn btn-secondary" href="#metodo">
-                Como funciona
-              </a>
+              <h1>QUEM CONTROLA O QUE COME, CONTROLA QUALQUER ÁREA DA VIDA</h1>
+
+              <p className="lead">
+                A nutrição vai muito além do corpo. Ela ensina disciplina,
+                consciência e domínio emocional,pilares de uma vida
+                verdadeiramente próspera. Meus atendimentos nutricionais são
+                para quem deseja uma evolução profunda e duradoura.
+              </p>
+
+              <div className="hero-actions">
+                <a className="btn btn-primary hero-main-cta" href="#contato">
+                  Agendar consulta
+                </a>
+                <span className="hero-cta-arrow" aria-hidden="true">
+                  ↗
+                </span>
+              </div>
+
+              <p className="hero-presential-note">◉ Presencial e online</p>
             </div>
-          </div>
-          <div className="hero-card" aria-hidden="true">
-            <div className="portrait" />
-            <div className="hero-card-text">
-              <p className="small">Atendimento online e presencial • São Paulo</p>
-              <p className="highlight">Foco em saúde, resultado e constância</p>
+
+            <div className="hero-media">
+              <img
+                src="/mariana-lima-nutri.png"
+                alt="Profissional sorrindo em consultório"
+              />
+
+              <div className="hero-floating-card">
+                <span className="hero-floating-avatar" aria-hidden="true" />
+                <div>
+                  <p>Mariana Lima</p>
+                  <small>Nutricionista</small>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </header>
 
-      <section className="container section" id="servicos">
-        <div className="section-head">
-          <p>Serviços</p>
-          <h2>Áreas de atuação</h2>
-        </div>
-        <div className="cards-3">
-          {services.map((service) => (
-            <article key={service.title} className="card">
-              <h3>{service.title}</h3>
-              <p>{service.description}</p>
-            </article>
-          ))}
+      <section className="about-section" id="sobre">
+        <div className="container about-grid">
+          <div className="about-video-card" aria-hidden="true">
+            <img src="/mariana-lima-nutri.png" alt="" />
+            <span className="about-play">▶</span>
+          </div>
+
+          <article className="about-copy">
+            <p className="about-kicker">Sobre</p>
+            <h2>Quem é Mariana Lima?</h2>
+
+            <p>
+              Sou nutricionista formada, apaixonada por ajudar pessoas a
+              conquistarem uma relação mais saudável com a alimentação, sem
+              dietas restritivas ou soluções milagrosas.
+            </p>
+
+            <p>
+              Acredito em uma nutrição realista, sustentável e individualizada,
+              respeitando sua rotina, preferências e objetivos.
+            </p>
+
+            <p>
+              Meu compromisso é te guiar com conhecimento, acolhimento e
+              estratégia para alcançar resultados duradouros.
+            </p>
+          </article>
         </div>
       </section>
 
